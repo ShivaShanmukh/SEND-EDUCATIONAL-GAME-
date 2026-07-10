@@ -1,0 +1,217 @@
+{
+  "id": "tudor-everyday-life",
+  "subject": "history",
+  "title": "Everyday Life in Tudor Britain",
+  "tagline": "Step inside rich and poor homes, 1485–1603.",
+  "reviewed": false,
+  "_sourceNotes": "Original writing from docs/mvp-build-brief.md Section 5, grounded in standard KS3 Tudor history. docs/reference/ PDF used for fact-checking only — structure and wording are not copied from it.",
+  "interactions": [
+    {
+      "id": "monarch-timeline",
+      "type": "drag-order",
+      "title": "Five Tudor monarchs",
+      "teaching": "The Tudor period ran from **1485 to 1603**, under five monarchs in turn. It began when **Henry VII** won the Wars of the Roses, and ended with the long reign of **Elizabeth I**.",
+      "prompt": "Put the five Tudor monarchs in the order they ruled.",
+      "hint": "It starts with a Henry and ends with Elizabeth. Edward was Henry VIII's young son.",
+      "illustration": "tudor-crown",
+      "illustrationAlt": "A golden Tudor crown above a red and white Tudor rose.",
+      "items": [
+        {
+          "id": "henry-vii",
+          "label": "Henry VII — founded the Tudor dynasty",
+          "why": "Henry VII came first. He won the Wars of the Roses in 1485 and started the Tudor dynasty."
+        },
+        {
+          "id": "henry-viii",
+          "label": "Henry VIII — six wives, broke from Rome",
+          "why": "Henry VIII was second — Henry VII's son, famous for his six wives and for breaking away from the Catholic Church."
+        },
+        {
+          "id": "edward-vi",
+          "label": "Edward VI — the boy king",
+          "why": "Edward VI came third. He was Henry VIII's young son and ruled only briefly as a child."
+        },
+        {
+          "id": "mary-i",
+          "label": "Mary I — tried to restore Catholicism",
+          "why": "Mary I was fourth. She tried to bring back Catholicism and became known for executing Protestants."
+        },
+        {
+          "id": "elizabeth-i",
+          "label": "Elizabeth I — the long, final reign",
+          "why": "Elizabeth I came last. Her long reign is remembered for stability, exploration, and conflict with Spain."
+        }
+      ]
+    },
+    {
+      "id": "household-sort",
+      "type": "sort",
+      "title": "Rich house or poor house?",
+      "teaching": "Wealth made an enormous difference in Tudor times. Rich families had large timber-framed houses, fine clothes, and expensive food. Most people were far poorer — small cottages, rough wool clothes, and simple food like **pottage**, a thick vegetable stew.",
+      "prompt": "Decide whether each of these belongs in a rich Tudor household or a poor one.",
+      "hint": "Ask: was this expensive? Glass, silk, sugar and tutors all cost a lot of money.",
+      "illustration": "tudor-homes",
+      "illustrationAlt": "Two Tudor homes side by side: a grand timber-framed house and a small thatched cottage.",
+      "buckets": [
+        { "id": "rich", "label": "Rich household" },
+        { "id": "poor", "label": "Poor household" }
+      ],
+      "items": [
+        {
+          "id": "silk-velvet",
+          "label": "Clothes made of silk and velvet, decorated with lace",
+          "bucket": "rich",
+          "why": "Silk and velvet were fine, costly fabrics — and strict rules said only the higher ranks could wear them."
+        },
+        {
+          "id": "rough-wool",
+          "label": "Plain rough wool clothes, repaired again and again",
+          "bucket": "poor",
+          "why": "Poor families wore rough wool and mended clothes rather than replacing them — new cloth was expensive."
+        },
+        {
+          "id": "glass-windows",
+          "label": "Glass in the windows",
+          "bucket": "rich",
+          "why": "Glass was a real luxury in Tudor times. Poor cottages had wooden shutters instead."
+        },
+        {
+          "id": "mud-floor",
+          "label": "A mud floor and a thatched roof",
+          "bucket": "poor",
+          "why": "Poor families lived in small one- or two-room cottages with mud floors and thatched roofs."
+        },
+        {
+          "id": "white-bread",
+          "label": "White bread, sugar, and spices from overseas",
+          "bucket": "rich",
+          "why": "White bread, sugar and imported spices were expensive — rich families ate them to show off their status."
+        },
+        {
+          "id": "pottage",
+          "label": "Pottage — a thick vegetable stew — most days",
+          "bucket": "poor",
+          "why": "Pottage was the everyday food of poor families, with meat only when it could be found."
+        },
+        {
+          "id": "private-tutor",
+          "label": "Children taught at home by a private tutor",
+          "bucket": "rich",
+          "why": "Rich children were often taught by tutors at home; boys might go on to grammar school or university."
+        },
+        {
+          "id": "child-work",
+          "label": "Children working from a young age — farming or spinning wool",
+          "bucket": "poor",
+          "why": "Few poor children got any schooling. Most started work young, helping with farming, spinning, or a trade."
+        }
+      ]
+    },
+    {
+      "id": "homes-match",
+      "type": "image-match",
+      "title": "Look closely at two Tudor homes",
+      "teaching": "Look carefully at what each home contains. A rich home had glass windows, many rooms, and a table laid with meat and white bread. A poor cottage had shutters, a mud floor, and a pot of pottage over the fire.",
+      "prompt": "Look at each picture. Which household does it come from?",
+      "hint": "Glass and feasts mean money. Thatch, shutters and pottage mean a poorer home.",
+      "illustration": "tudor-homes",
+      "illustrationAlt": "Two Tudor homes side by side: a grand timber-framed house and a small thatched cottage.",
+      "options": [
+        { "id": "rich", "label": "The rich household" },
+        { "id": "poor", "label": "The poor household" }
+      ],
+      "items": [
+        {
+          "id": "pic-glass-window",
+          "illustration": "glass-window",
+          "illustrationAlt": "A window made of many small diamond-shaped panes of glass in a dark wooden frame.",
+          "answer": "rich",
+          "why": "Glass windows belonged to the **rich household** — glass was a luxury most families could not afford."
+        },
+        {
+          "id": "pic-thatched-cottage",
+          "illustration": "thatched-cottage",
+          "illustrationAlt": "A small cottage with a straw thatched roof and plain wooden shutters instead of glass.",
+          "answer": "poor",
+          "why": "This is the **poor household** — a small thatched cottage with wooden shutters instead of glass."
+        },
+        {
+          "id": "pic-feast-table",
+          "illustration": "feast-table",
+          "illustrationAlt": "A long table laid with roasted meat, white bread, and dishes of spices.",
+          "answer": "rich",
+          "why": "A table of meat, white bread and spices belonged to the **rich household** — all expensive foods that showed off status."
+        },
+        {
+          "id": "pic-pottage-pot",
+          "illustration": "pottage-pot",
+          "illustrationAlt": "A simple iron pot of thick vegetable stew hanging over a small fire.",
+          "answer": "poor",
+          "why": "Pottage — thick vegetable stew — was the everyday meal of the **poor household**."
+        }
+      ]
+    },
+    {
+      "id": "tudor-cause-effect",
+      "type": "cause-effect",
+      "title": "The Poor Law and the Armada",
+      "teaching": "As towns grew, poverty became a serious problem. The **Poor Law** made local parishes support the 'deserving poor' — people who could not work — but treated those seen as unwilling to work very harshly. Meanwhile, rivalry with Spain led to the **Spanish Armada** of 1588.",
+      "prompt": "Read each situation and choose what happened.",
+      "hint": "The Poor Law treated people who could not work very differently from people it thought would not work.",
+      "illustration": "armada-ship",
+      "illustrationAlt": "A Tudor galleon with square sails on a stormy sea.",
+      "steps": [
+        {
+          "id": "poor-law-outcome",
+          "scenario": "An elderly villager in Tudor England is too ill to work and has no money left.",
+          "question": "Under the Poor Law, what happens to her?",
+          "options": [
+            {
+              "id": "parish-help",
+              "label": "Her local parish gives her basic food or shelter",
+              "correct": true,
+              "why": "Right — she counted as one of the 'deserving poor', unable to work through age or illness, so the parish had to support her."
+            },
+            {
+              "id": "punished",
+              "label": "She is whipped and punished as a vagrant",
+              "correct": false,
+              "why": "Not this one — harsh punishment was for people seen as able to work but unwilling. Because she cannot work, her parish gives her basic food or shelter."
+            },
+            {
+              "id": "royal-pension",
+              "label": "The monarch personally sends her money",
+              "correct": false,
+              "why": "Not this one — support came from the local parish, not from the monarch. Her parish gives her basic food or shelter."
+            }
+          ]
+        },
+        {
+          "id": "armada-outcome",
+          "scenario": "In 1588, Spain sends a huge fleet of ships — the Spanish Armada — to invade England.",
+          "question": "What happened to the Armada?",
+          "options": [
+            {
+              "id": "defeated",
+              "label": "It was defeated, helped by English naval tactics and fierce storms",
+              "correct": true,
+              "why": "Right — English tactics and severe storms scattered the Spanish ships. It is still remembered as a famous English victory."
+            },
+            {
+              "id": "conquered",
+              "label": "It landed and conquered England",
+              "correct": false,
+              "why": "Not this one — the Armada never managed to land its army. It was defeated by English naval tactics and fierce storms."
+            },
+            {
+              "id": "turned-back",
+              "label": "It turned back peacefully after Spain and England made friends",
+              "correct": false,
+              "why": "Not this one — there was no sudden friendship. The Armada was defeated by English naval tactics and fierce storms."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+/* Fading Map — visual system from docs/design-system.md.
+   Calm and predictable first: one accent for "you can act on this" (amber),
+   one colour per subject for "restored" (teal / clay), no decorative motion. */
+
+:root {
+  --paper: #f2ebdd;
+  --paper-bright: #fbf7ee;
+  --fog: #b8bcc2;
+  --teal: #2f7b6f;
+  --teal-soft: #e2ede9;
+  --clay: #c97b5a;
+  --clay-soft: #f3e4dc;
+  --ink: #3a3128;
+  --ink-soft: #6b6156;
+  --amber: #e3a857;
+  --amber-soft: #f7e8cf;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 3rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin: 0.25rem 0;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 0 0 0.75rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* --- Buttons: large targets, one consistent "actionable" signal --- */
+.btn {
+  font: inherit;
+  font-weight: 700;
+  color: var(--ink);
+  min-height: 48px;
+  padding: 0.6rem 1.25rem;
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  cursor: pointer;
+  background: none;
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.btn-primary {
+  background: var(--amber);
+  border-color: var(--amber);
+}
+
+.btn-choice {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: var(--paper-bright);
+  border-color: rgba(58, 49, 40, 0.25);
+  font-weight: 400;
+}
+
+.btn-choice:hover {
+  border-color: var(--amber);
+}
+
+.btn-hint {
+  border-color: var(--amber);
+  background: var(--amber-soft);
+}
+
+.btn-quiet {
+  padding-left: 0.25rem;
+  text-decoration: underline;
+  font-weight: 400;
+}
+
+.choice-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+/* --- Map view --- */
+.map-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.map-intro {
+  color: var(--ink-soft);
+  max-width: 34rem;
+  margin: 0.5rem auto 0;
+}
+
+.zone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.zone-card {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper-bright);
+  border: 2px solid rgba(58, 49, 40, 0.15);
+  border-radius: var(--radius);
+  padding: 1.25rem 1rem;
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+
+.zone-card:hover {
+  border-color: var(--amber);
+}
+
+.zone-card:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.zone-card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.zone-card-tagline {
+  color: var(--ink-soft);
+}
+
+.zone-card-status {
+  font-weight: 700;
+  margin-top: 0.25rem;
+}
+
+/* --- The signature moment: fog crossfades into subject colour --- */
+.zone-badge {
+  width: min(180px, 55vw);
+}
+
+.zone-badge .wedge {
+  fill: var(--fog);
+  stroke: var(--paper);
+  stroke-width: 5;
+  transition: fill 550ms ease;
+}
+
+.subject-geography .wedge.restored {
+  fill: var(--teal);
+  animation: bloom 600ms ease;
+}
+
+.subject-history .wedge.restored {
+  fill: var(--clay);
+  animation: bloom 600ms ease;
+}
+
+@keyframes bloom {
+  50% {
+    filter: brightness(1.3);
+  }
+}
+
+/* --- Zone view --- */
+.zone-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.zone-header h1 {
+  flex: 1;
+  font-size: 1.4rem;
+}
+
+.panel {
+  background: var(--paper-bright);
+  border: 2px solid rgba(58, 49, 40, 0.12);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.teach-panel,
+.restored-panel {
+  text-align: center;
+  justify-items: center;
+}
+
+.teach-text {
+  max-width: 34rem;
+  margin: 0;
+  text-align: left;
+}
+
+.illustration {
+  width: min(320px, 100%);
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.illustration-match {
+  display: block;
+  margin: 0 auto;
+}
+
+.prompt {
+  font-weight: 700;
+  margin: 0;
+}
+
+.subprompt,
+.scenario {
+  margin: 0.5rem 0 0;
+}
+
+.scenario {
+  background: var(--paper);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+}
+
+.hint-text {
+  background: var(--amber-soft);
+  border-left: 5px solid var(--amber);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 0.6rem 0.9rem;
+  margin: 0;
+}
+
+.sort-card {
+  background: var(--paper);
+  border: 2px solid rgba(58, 49, 40, 0.2);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  font-weight: 700;
+}
+
+.placed-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.5rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.subject-geography .placed-item {
+  border-left: 4px solid var(--teal);
+  padding-left: 0.5rem;
+}
+
+.subject-history .placed-item {
+  border-left: 4px solid var(--clay);
+  padding-left: 0.5rem;
+}
+
+/* --- Feedback: soft, brief, never loud --- */
+.feedback-panel {
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  display: grid;
+  gap: 0.5rem;
+  justify-items: start;
+}
+
+.feedback-correct {
+  background: var(--teal-soft);
+  border: 2px solid var(--teal);
+  animation: settle 350ms ease;
+}
+
+.feedback-gentle {
+  background: var(--amber-soft);
+  border: 2px solid var(--amber);
+}
+
+.feedback-lead {
+  font-weight: 700;
+  margin: 0;
+}
+
+.feedback-why {
+  margin: 0;
+}
+
+@keyframes settle {
+  0% {
+    transform: scale(0.985);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.restored-lead {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Reduced motion: changes still happen, instantly, without animation. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 1.05rem;
+  }
+
+  .panel {
+    padding: 1rem;
+  }
+}

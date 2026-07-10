@@ -1,0 +1,192 @@
+{
+  "id": "river-system",
+  "subject": "geography",
+  "title": "The River System",
+  "tagline": "Follow a river from its source to the sea.",
+  "reviewed": false,
+  "_sourceNotes": "Original writing from docs/mvp-build-brief.md Section 4, grounded in standard KS3 river geography. docs/reference/ks3-rivers-knowledge-organiser.pdf used for fact-checking only — structure and wording are not copied from it.",
+  "interactions": [
+    {
+      "id": "river-journey-order",
+      "type": "drag-order",
+      "title": "A river's journey",
+      "teaching": "A river is a channel of flowing water. The **source** is where it begins — often a spring or lake high in the hills. Smaller streams called **tributaries** join it. The place where a tributary joins is a **confluence**. The **mouth** is where the river meets the sea.",
+      "prompt": "Put the parts of the river's journey in order, from where it starts to where it ends.",
+      "hint": "The source is the very first point. The mouth is the very last — where the river meets the sea.",
+      "illustration": "river-journey",
+      "illustrationAlt": "A simple diagram of a river flowing from hills down to the sea, joined by a smaller stream on the way.",
+      "items": [
+        {
+          "id": "source",
+          "label": "Source — where the river begins",
+          "why": "The source comes first. It is the exact point where the river starts, high in the hills."
+        },
+        {
+          "id": "tributary",
+          "label": "Tributary — a smaller stream that joins the river",
+          "why": "Tributaries join the river after it has started flowing, on its way downhill."
+        },
+        {
+          "id": "confluence",
+          "label": "Confluence — the point where two rivers meet",
+          "why": "The confluence is where the tributary meets the bigger river — so it comes after the tributary."
+        },
+        {
+          "id": "mouth",
+          "label": "Mouth — where the river meets the sea",
+          "why": "The mouth comes last. It is the end of the river's journey, where it reaches the sea."
+        }
+      ]
+    },
+    {
+      "id": "erosion-sort",
+      "type": "sort",
+      "title": "How rivers wear away the land",
+      "teaching": "A river wears away the land it flows through. This is called **erosion**, and it happens in four ways. Match each description to the right name.",
+      "prompt": "Read each description, then choose which type of erosion it is.",
+      "hint": "Think about what each word sounds like: 'hydraulic' is about water power, 'abrasion' is about scraping.",
+      "illustration": "erosion-river",
+      "illustrationAlt": "A fast river wearing away its bank, with small stones tumbling in the water.",
+      "buckets": [
+        { "id": "hydraulic-action", "label": "Hydraulic action" },
+        { "id": "abrasion", "label": "Abrasion" },
+        { "id": "corrosion", "label": "Corrosion" },
+        { "id": "attrition", "label": "Attrition" }
+      ],
+      "items": [
+        {
+          "id": "force-of-water",
+          "label": "Fast-moving water smashes against the bank and knocks material loose",
+          "bucket": "hydraulic-action",
+          "why": "This is **hydraulic action** — the sheer force of the water itself doing the damage."
+        },
+        {
+          "id": "sandpaper",
+          "label": "Sediment carried by the river scrapes the riverbed like sandpaper",
+          "bucket": "abrasion",
+          "why": "This is **abrasion** — material in the water grinding against the bed and banks."
+        },
+        {
+          "id": "dissolve",
+          "label": "Chemicals in the water slowly dissolve some rocks, like limestone",
+          "bucket": "corrosion",
+          "why": "This is **corrosion** — the water chemically dissolving the rock."
+        },
+        {
+          "id": "knock-together",
+          "label": "Rocks carried by the river knock into each other, getting smaller and smoother",
+          "bucket": "attrition",
+          "why": "This is **attrition** — rocks wearing each other down. That is why rocks near the mouth are small and round."
+        }
+      ]
+    },
+    {
+      "id": "landform-match",
+      "type": "image-match",
+      "title": "Spot the landform",
+      "teaching": "Erosion and deposition create shapes in the landscape. A **waterfall** forms where hard rock sits over soft rock. A **gorge** is the steep valley a waterfall leaves behind. A **meander** is a bend, and an **oxbow lake** is a bend that got cut off.",
+      "prompt": "Look at each picture and choose what it shows.",
+      "hint": "Look for water falling (waterfall), steep sides (gorge), a bend (meander), or a curved lake on its own (oxbow lake).",
+      "illustration": "waterfall",
+      "illustrationAlt": "Water plunging over a rocky ledge into a pool below.",
+      "options": [
+        { "id": "waterfall", "label": "Waterfall — water plunges over a ledge of hard rock" },
+        { "id": "gorge", "label": "Gorge — a narrow valley with steep sides" },
+        { "id": "meander", "label": "Meander — a wide bend in the river" },
+        { "id": "oxbow-lake", "label": "Oxbow lake — a curved lake cut off from the river" }
+      ],
+      "items": [
+        {
+          "id": "pic-waterfall",
+          "illustration": "waterfall",
+          "illustrationAlt": "Water plunging over a rocky ledge into a pool below.",
+          "answer": "waterfall",
+          "why": "This is a **waterfall**. Soft rock under the hard ledge erodes faster, so the water plunges over the top."
+        },
+        {
+          "id": "pic-gorge",
+          "illustration": "gorge",
+          "illustrationAlt": "A river running through a narrow valley with tall, steep rocky sides.",
+          "answer": "gorge",
+          "why": "This is a **gorge** — the steep-sided valley left behind as a waterfall slowly moves upstream."
+        },
+        {
+          "id": "pic-meander",
+          "illustration": "meander",
+          "illustrationAlt": "A river curving in a wide S-shaped bend across flat land.",
+          "answer": "meander",
+          "why": "This is a **meander**. Water on the outside of the bend erodes the bank; water on the inside drops material."
+        },
+        {
+          "id": "pic-oxbow",
+          "illustration": "oxbow-lake",
+          "illustrationAlt": "A curved, U-shaped lake sitting beside a river that now flows straight past it.",
+          "answer": "oxbow-lake",
+          "why": "This is an **oxbow lake** — a meander loop that got cut off when the river broke through the narrow neck of land."
+        }
+      ]
+    },
+    {
+      "id": "flood-cause-effect",
+      "type": "cause-effect",
+      "title": "Why rivers flood",
+      "teaching": "A flood happens when a river gets more water than its channel can hold. Steep slopes, heavy rain, and hard surfaces like concrete all make flooding more likely. In the winter of 2013–2014, flat, low-lying **Somerset** flooded for weeks after an unusually wet spell.",
+      "prompt": "Read each situation and choose what happens next.",
+      "hint": "Concrete stops rain soaking into the ground — so where does the water go instead?",
+      "illustration": "flood-scene",
+      "illustrationAlt": "A river overflowing its banks onto fields and a road, with rain falling.",
+      "steps": [
+        {
+          "id": "flood-outcome",
+          "scenario": "A town sits beside a river. The slopes around it are steep, its car parks are concrete, and it has rained heavily for days.",
+          "question": "What is most likely to happen?",
+          "options": [
+            {
+              "id": "flooding",
+              "label": "The river overflows and floods the town",
+              "correct": true,
+              "why": "Right — steep slopes and concrete send the rain straight into the river instead of soaking away, so it fills up fast and overflows."
+            },
+            {
+              "id": "dries-up",
+              "label": "The river dries up",
+              "correct": false,
+              "why": "Not this one — heavy rain adds water to the river. The danger here is too much water, not too little. The river overflows and floods the town."
+            },
+            {
+              "id": "no-change",
+              "label": "Nothing changes",
+              "correct": false,
+              "why": "Not this one — steep slopes and concrete mean the rain rushes straight into the river, so it overflows and floods the town."
+            }
+          ]
+        },
+        {
+          "id": "flood-management",
+          "scenario": "The town wants to lower the risk of flooding happening again.",
+          "question": "Which of these would sensibly help?",
+          "options": [
+            {
+              "id": "afforestation",
+              "label": "Plant trees on the slopes above the town",
+              "correct": true,
+              "why": "Right — this is **afforestation**. Tree roots and leaves catch and slow the rain before it reaches the river."
+            },
+            {
+              "id": "more-concrete",
+              "label": "Cover more ground with concrete",
+              "correct": false,
+              "why": "Not this one — concrete stops rain soaking away, which makes flooding worse. Planting trees on the slopes would slow the rain down instead."
+            },
+            {
+              "id": "build-closer",
+              "label": "Build new houses right next to the river",
+              "correct": false,
+              "why": "Not this one — land next to a river floods most often, so planners keep houses away from it. Planting trees on the slopes would actually lower the risk."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
