@@ -2,6 +2,7 @@
   "id": "tudor-everyday-life",
   "subject": "history",
   "title": "Everyday Life in Tudor Britain",
+  "shortTitle": "Tudor Britain",
   "tagline": "Step inside rich and poor homes, 1485–1603.",
   "reviewed": false,
   "_sourceNotes": "Original writing from docs/mvp-build-brief.md Section 5, grounded in standard KS3 Tudor history. docs/reference/ PDF used for fact-checking only — structure and wording are not copied from it.",

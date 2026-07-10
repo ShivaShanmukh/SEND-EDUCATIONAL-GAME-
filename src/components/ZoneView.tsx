@@ -10,6 +10,7 @@ import { DragOrder } from "./interactions/DragOrder";
 import { ImageMatch } from "./interactions/ImageMatch";
 import { RichText } from "./interactions/shared";
 import { Sort } from "./interactions/Sort";
+import { ZoneProgressPreview } from "./map/ZoneProgressPreview";
 
 interface Props {
   zone: ZoneContent;
@@ -111,6 +112,11 @@ export function ZoneView({
       </header>
       {phase === "restored" || current === undefined ? (
         <div className="panel restored-panel">
+          <ZoneProgressPreview
+            zoneId={zone.id}
+            progress={completedIds.length}
+            total={zone.interactions.length}
+          />
           <p className="restored-lead">
             {zoneDone ? UI_TEXT.zoneComplete(zone.title) : UI_TEXT.pieceRestored}
           </p>

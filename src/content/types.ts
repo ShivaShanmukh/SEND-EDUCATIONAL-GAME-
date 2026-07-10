@@ -96,6 +96,8 @@ export interface ZoneContent {
   id: string;
   subject: "geography" | "history";
   title: string;
+  /** Short label used on the front-page map marker. */
+  shortTitle?: string;
   tagline: string;
   reviewed: boolean;
   _sourceNotes?: string;

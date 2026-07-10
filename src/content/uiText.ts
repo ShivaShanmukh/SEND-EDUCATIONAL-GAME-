@@ -5,8 +5,10 @@
 export const UI_TEXT = {
   appTitle: "Fading Map",
   appIntro:
-    "The map has faded to grey. Choose a place to explore — every task you finish brings a piece of it back to life.",
+    "The map of Britain has faded to grey. Choose a place to explore — every task you finish brings a piece of it back to life, right where it really belongs.",
   chooseZone: "Choose a place to explore",
+  mapAttribution:
+    "Map outline from ONS Open Geography boundary data, Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2024.",
   backToMap: "Back to map",
   hint: "Hint",
   start: "Start",

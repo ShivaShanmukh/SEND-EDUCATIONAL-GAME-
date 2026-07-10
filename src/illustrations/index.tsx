@@ -1,8 +1,15 @@
 import type { ReactElement } from "react";
+import { HIGHLAND_ART } from "./highlands";
 import { RIVER_ART } from "./rivers";
+import { ROMAN_ART } from "./romans";
 import { TUDOR_ART } from "./tudor";
 
-const ART: Record<string, ReactElement> = { ...RIVER_ART, ...TUDOR_ART };
+const ART: Record<string, ReactElement> = {
+  ...RIVER_ART,
+  ...TUDOR_ART,
+  ...HIGHLAND_ART,
+  ...ROMAN_ART,
+};
 
 interface IllustrationProps {
   id: string;

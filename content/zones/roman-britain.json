@@ -1,0 +1,201 @@
+{
+  "id": "roman-britain",
+  "subject": "history",
+  "title": "Roman Britain",
+  "shortTitle": "Roman Britain",
+  "tagline": "Roads, towns, and a wall across the north.",
+  "reviewed": false,
+  "_sourceNotes": "Original writing from docs/expansion-living-map.md Section 5, grounded in standard KS3 Roman Britain history. No textbook structure or wording copied.",
+  "interactions": [
+    {
+      "id": "roman-timeline",
+      "type": "drag-order",
+      "title": "Roman Britain in order",
+      "teaching": "The Roman army invaded Britain in **AD 43** and stayed for roughly **350 years** — longer than the whole Tudor period. They left around **AD 410**, when Roman forces withdrew.",
+      "prompt": "Put these events from Roman Britain in the order they happened.",
+      "hint": "It starts with the invasion in AD 43 and ends with the Romans leaving around AD 410.",
+      "illustration": "roman-road",
+      "illustrationAlt": "A straight stone road running through green countryside towards the horizon.",
+      "items": [
+        {
+          "id": "invasion",
+          "label": "AD 43 — the Roman army invades Britain",
+          "why": "The invasion comes first — Roman soldiers landed in Britain in AD 43."
+        },
+        {
+          "id": "roads-towns",
+          "label": "Straight roads and new towns spread across Britain",
+          "why": "After taking control, the Romans built their network of straight roads and founded towns — this came after the invasion."
+        },
+        {
+          "id": "wall-built",
+          "label": "AD 122 — Emperor Hadrian orders a great wall in the north",
+          "why": "Hadrian's Wall came later, in AD 122 — about eighty years after the invasion."
+        },
+        {
+          "id": "romans-leave",
+          "label": "Around AD 410 — the Roman army leaves Britain",
+          "why": "The Romans left last of all, around AD 410, after roughly 350 years in Britain."
+        }
+      ]
+    },
+    {
+      "id": "villa-town-sort",
+      "type": "sort",
+      "title": "Villa or town house?",
+      "teaching": "Daily life in Roman Britain depended on wealth. A rich family might live in a **villa** — a large country house, sometimes with under-floor heating (a **hypocaust**) and mosaic floors. Ordinary town families lived in simpler houses, often around a small courtyard.",
+      "prompt": "Decide whether each of these belongs to a wealthy villa family or an ordinary town family.",
+      "hint": "Heating under the floor, mosaics and togas all cost money. Simple and everyday points to the town.",
+      "illustration": "roman-villa",
+      "illustrationAlt": "A large Roman country house with a red tiled roof and columns at the entrance.",
+      "buckets": [
+        { "id": "villa", "label": "Wealthy villa family" },
+        { "id": "town", "label": "Ordinary town family" }
+      ],
+      "items": [
+        {
+          "id": "hypocaust",
+          "label": "Under-floor heating, called a hypocaust",
+          "bucket": "villa",
+          "why": "A hypocaust was expensive engineering — warm air flowing under the floors of a wealthy villa."
+        },
+        {
+          "id": "mosaic",
+          "label": "Decorated mosaic floors made of tiny tiles",
+          "bucket": "villa",
+          "why": "Mosaic floors took skilled craftspeople a long time to lay — a show of wealth in a villa."
+        },
+        {
+          "id": "toga",
+          "label": "A toga for formal occasions",
+          "bucket": "villa",
+          "why": "The toga was worn by wealthier Romans on formal occasions — most people wore a simple tunic instead."
+        },
+        {
+          "id": "courtyard-house",
+          "label": "A simple house built around a small courtyard",
+          "bucket": "town",
+          "why": "Ordinary town-dwellers lived in simpler houses, often built around a small courtyard."
+        },
+        {
+          "id": "tunic",
+          "label": "A plain tunic worn every day",
+          "bucket": "town",
+          "why": "The simple tunic was everyday clothing for most people in Roman Britain."
+        },
+        {
+          "id": "near-market",
+          "label": "Living a short walk from the town marketplace",
+          "bucket": "town",
+          "why": "Town families lived close to the marketplace and streets — villas stood out in the countryside."
+        }
+      ]
+    },
+    {
+      "id": "roman-town-match",
+      "type": "image-match",
+      "title": "Roman town, or older settlement?",
+      "teaching": "Roman towns looked very different from the scattered settlements that came before. The Romans built **public bathhouses** (the town of Bath is named for its famous one), marketplaces, organized streets, and long, straight roads.",
+      "prompt": "Look at each picture. Does it belong to a Roman town, or a settlement from before the Romans?",
+      "hint": "Straight lines, stone, and baths are Roman. Round wooden houses came before.",
+      "illustration": "bathhouse",
+      "illustrationAlt": "A Roman bathhouse with columns and steam rising from a rectangular green pool.",
+      "options": [
+        { "id": "roman", "label": "A Roman town" },
+        { "id": "pre-roman", "label": "A settlement from before the Romans" }
+      ],
+      "items": [
+        {
+          "id": "pic-bathhouse",
+          "illustration": "bathhouse",
+          "illustrationAlt": "A Roman bathhouse with columns and steam rising from a rectangular green pool.",
+          "answer": "roman",
+          "why": "Public **bathhouses** were a Roman feature — the town of Bath is named for its hot-spring bathhouse, still visible today."
+        },
+        {
+          "id": "pic-straight-road",
+          "illustration": "roman-road",
+          "illustrationAlt": "A straight stone road running through green countryside towards the horizon.",
+          "answer": "roman",
+          "why": "Long, straight, solidly built roads were **Roman** — built to move soldiers and supplies quickly, and used for trade too."
+        },
+        {
+          "id": "pic-roundhouse",
+          "illustration": "roundhouse",
+          "illustrationAlt": "A round house with wooden walls and a cone-shaped thatched roof.",
+          "answer": "pre-roman",
+          "why": "Round houses of wood and thatch belong to the settlements from **before the Romans** — very unlike Rome's straight streets."
+        },
+        {
+          "id": "pic-scattered-huts",
+          "illustration": "scattered-huts",
+          "illustrationAlt": "A handful of small round huts scattered loosely across open land, with no streets.",
+          "answer": "pre-roman",
+          "why": "Scattered settlements with no planned streets came **before the Romans** — Roman towns had organized street layouts."
+        }
+      ]
+    },
+    {
+      "id": "hadrians-wall-cause-effect",
+      "type": "cause-effect",
+      "title": "Hadrian's Wall",
+      "teaching": "Around **AD 122**, Emperor Hadrian ordered a huge wall built across northern Britain — about **73 miles** long, patrolled by soldiers stationed in forts along its length. It marked the northern edge of Roman control.",
+      "prompt": "Read each situation and choose the right answer.",
+      "hint": "Think of the wall as a giant statement: Roman control ends here.",
+      "illustration": "hadrians-wall",
+      "illustrationAlt": "A long stone wall running over green hills, with a small square fort on its line.",
+      "steps": [
+        {
+          "id": "wall-purpose",
+          "scenario": "Around AD 122, Emperor Hadrian orders a huge wall to be built across the width of northern Britain.",
+          "question": "What was the wall for?",
+          "options": [
+            {
+              "id": "mark-frontier",
+              "label": "To mark and defend the northern edge of Roman control",
+              "correct": true,
+              "why": "Right — historians understand it as a huge, deliberate statement of where Roman authority began and ended."
+            },
+            {
+              "id": "constant-battle",
+              "label": "To fight one never-ending battle along its whole length",
+              "correct": false,
+              "why": "Not this one — it wasn't a battlefront in constant fighting. It marked and defended the northern edge of Roman control."
+            },
+            {
+              "id": "keep-rain-out",
+              "label": "To keep the rain out of Roman towns",
+              "correct": false,
+              "why": "Not this one — no wall can stop the weather! It marked and defended the northern edge of Roman control."
+            }
+          ]
+        },
+        {
+          "id": "wall-soldiers",
+          "scenario": "The finished wall stretched around 73 miles across northern Britain.",
+          "question": "Who kept watch along it?",
+          "options": [
+            {
+              "id": "soldiers-forts",
+              "label": "Roman soldiers stationed in forts along the wall",
+              "correct": true,
+              "why": "Right — soldiers lived in forts built along the wall's length and patrolled it."
+            },
+            {
+              "id": "nobody",
+              "label": "Nobody — the wall looked after itself",
+              "correct": false,
+              "why": "Not this one — a wall alone controls nothing. Roman soldiers stationed in forts along its length patrolled it."
+            },
+            {
+              "id": "local-farmers",
+              "label": "Local farmers who lived nearby",
+              "correct": false,
+              "why": "Not this one — patrolling the wall was the Roman army's job, done by soldiers stationed in forts along its length."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

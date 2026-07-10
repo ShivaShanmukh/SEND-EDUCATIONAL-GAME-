@@ -8,6 +8,7 @@
     "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "subject": { "enum": ["geography", "history"] },
     "title": { "type": "string", "minLength": 1 },
+    "shortTitle": { "type": "string", "minLength": 1 },
     "tagline": { "type": "string", "minLength": 1 },
     "reviewed": { "type": "boolean" },
     "_sourceNotes": { "type": "string" },

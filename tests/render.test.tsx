@@ -5,12 +5,16 @@ import { ZoneView } from "../src/components/ZoneView";
 import { ZONES } from "../src/content/zones";
 import { createSession } from "../src/engine/adaptive";
 
+function escapeHtml(text: string): string {
+  return text.replace(/&/g, "&amp;").replace(/'/g, "&#x27;");
+}
+
 describe("App", () => {
-  it("renders the faded map with both zones", () => {
+  it("renders the faded map with every zone", () => {
     const html = renderToString(<App />);
     expect(html).toContain("Fading Map");
     for (const zone of ZONES) {
-      expect(html).toContain(zone.title);
+      expect(html).toContain(escapeHtml(zone.title));
     }
   });
 });
@@ -28,8 +32,7 @@ describe.each(ZONES.map((z) => [z.id, z] as const))(
           onBackToMap={() => undefined}
         />,
       );
-      const escapedTitle = zone.interactions[0].title.replace(/'/g, "&#x27;");
-      expect(html).toContain(escapedTitle);
+      expect(html).toContain(escapeHtml(zone.interactions[0].title));
       expect(html).toContain("Start");
     });
 

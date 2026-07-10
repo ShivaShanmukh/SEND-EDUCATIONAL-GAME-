@@ -2,6 +2,7 @@
   "id": "river-system",
   "subject": "geography",
   "title": "The River System",
+  "shortTitle": "River System",
   "tagline": "Follow a river from its source to the sea.",
   "reviewed": false,
   "_sourceNotes": "Original writing from docs/mvp-build-brief.md Section 4, grounded in standard KS3 river geography. docs/reference/ks3-rivers-knowledge-organiser.pdf used for fact-checking only — structure and wording are not copied from it.",

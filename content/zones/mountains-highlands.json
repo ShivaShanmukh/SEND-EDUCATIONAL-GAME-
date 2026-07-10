@@ -1,0 +1,195 @@
+{
+  "id": "mountains-highlands",
+  "subject": "geography",
+  "title": "Mountains & Highlands",
+  "shortTitle": "Highlands",
+  "tagline": "How ice carved the high places of Britain.",
+  "reviewed": false,
+  "_sourceNotes": "Original writing from docs/expansion-living-map.md Section 4, grounded in standard KS3 glaciation and upland geography. No textbook structure or wording copied.",
+  "interactions": [
+    {
+      "id": "corrie-formation-order",
+      "type": "drag-order",
+      "title": "How ice carved a corrie",
+      "teaching": "Much of the Scottish Highlands is very old, hard rock. During past ice ages, huge sheets of ice ground away at it. A **corrie** is a deep, bowl-shaped hollow scooped out by ice at the top of a mountain.",
+      "prompt": "Put the stages of a corrie forming in the right order.",
+      "hint": "It starts with snow falling, and ends with the ice melting away.",
+      "illustration": "corrie",
+      "illustrationAlt": "A mountain top with a deep bowl-shaped hollow scooped out of one side, holding a small lake.",
+      "items": [
+        {
+          "id": "snow-collects",
+          "label": "Snow collects in a hollow high on a mountain",
+          "why": "It starts with snow — year after year it gathers in a sheltered hollow near the mountain top."
+        },
+        {
+          "id": "ice-forms",
+          "label": "The snow packs down into heavy ice",
+          "why": "Next the layers of snow squash down into solid ice — much heavier than loose snow."
+        },
+        {
+          "id": "ice-grinds",
+          "label": "The moving ice grinds the hollow deeper and deeper",
+          "why": "Then the ice slowly moves and grinds at the rock, scooping the hollow into a deep bowl."
+        },
+        {
+          "id": "ice-melts",
+          "label": "The ice melts, leaving a deep bowl called a corrie",
+          "why": "Last of all the ice melts away, leaving behind the bowl-shaped hollow — the corrie."
+        }
+      ]
+    },
+    {
+      "id": "upland-use-sort",
+      "type": "sort",
+      "title": "Who uses the uplands?",
+      "teaching": "Upland areas support different ways of life than lowland Britain. **Sheep** graze on steep, thin-soiled land where crops would struggle. Fast-flowing water from high ground powers **hydroelectric** stations and fills **reservoirs**. Dramatic landscapes attract walkers and tourists.",
+      "prompt": "Decide whether each of these suits the uplands, or suits the lowlands better.",
+      "hint": "Think about steep, thin-soiled land and fast-flowing water — what works there, and what needs flat, rich soil?",
+      "illustration": "upland-uses",
+      "illustrationAlt": "A highland scene with sheep on a slope, a dam across a valley, and a walker on a path.",
+      "buckets": [
+        { "id": "uplands", "label": "Suits the uplands" },
+        { "id": "lowlands", "label": "Suits the lowlands better" }
+      ],
+      "items": [
+        {
+          "id": "sheep-grazing",
+          "label": "Sheep grazing on steep, thin-soiled slopes",
+          "bucket": "uplands",
+          "why": "Sheep suit the uplands — they can graze on steep, thin-soiled land where crops would struggle."
+        },
+        {
+          "id": "wheat-fields",
+          "label": "Large fields of wheat and other crops",
+          "bucket": "lowlands",
+          "why": "Crops need flatter land and richer soil, so big arable fields suit the lowlands better."
+        },
+        {
+          "id": "hydroelectric",
+          "label": "Hydroelectric power from fast-flowing streams",
+          "bucket": "uplands",
+          "why": "Fast-flowing water rushing down from high ground is exactly what hydroelectric power needs."
+        },
+        {
+          "id": "reservoirs",
+          "label": "Reservoirs collecting water from high ground",
+          "bucket": "uplands",
+          "why": "Uplands catch a lot of rain, so valleys there are often dammed to store water in reservoirs."
+        },
+        {
+          "id": "hiking",
+          "label": "Hiking among dramatic, open landscapes",
+          "bucket": "uplands",
+          "why": "Dramatic, open upland landscapes attract walkers and tourists — though tourism can create tension with farming and conservation."
+        },
+        {
+          "id": "vegetable-farms",
+          "label": "Flat farms growing rows of vegetables",
+          "bucket": "lowlands",
+          "why": "Vegetables need flat land and deeper soil — that is lowland farming."
+        }
+      ]
+    },
+    {
+      "id": "glacial-landform-match",
+      "type": "image-match",
+      "title": "Spot the ice-carved landform",
+      "teaching": "Glaciers left distinctive shapes behind. A **corrie** is a bowl-shaped hollow near a mountain top. A **U-shaped valley** was widened and flattened by a glacier flowing through it. A **ribbon lake** is a long, narrow lake left on the valley floor.",
+      "prompt": "Look at each picture and choose what it shows.",
+      "hint": "A bowl near the top (corrie), a wide flat-bottomed valley (U-shaped), or a long thin lake (ribbon lake).",
+      "illustration": "u-shaped-valley",
+      "illustrationAlt": "A wide valley with steep sides and a flat floor, shaped like the letter U.",
+      "options": [
+        { "id": "corrie", "label": "Corrie — a bowl-shaped hollow high on a mountain" },
+        { "id": "u-shaped-valley", "label": "U-shaped valley — widened and flattened by a glacier" },
+        { "id": "ribbon-lake", "label": "Ribbon lake — a long, narrow lake on the valley floor" }
+      ],
+      "items": [
+        {
+          "id": "pic-corrie",
+          "illustration": "corrie",
+          "illustrationAlt": "A mountain top with a deep bowl-shaped hollow scooped out of one side, holding a small lake.",
+          "answer": "corrie",
+          "why": "This is a **corrie** — ice gathered near the mountain top and ground out a deep, bowl-shaped hollow."
+        },
+        {
+          "id": "pic-u-valley",
+          "illustration": "u-shaped-valley",
+          "illustrationAlt": "A wide valley with steep sides and a flat floor, shaped like the letter U.",
+          "answer": "u-shaped-valley",
+          "why": "This is a **U-shaped valley** — a glacier flowed through and widened it. River valleys are narrow and V-shaped instead."
+        },
+        {
+          "id": "pic-ribbon-lake",
+          "illustration": "ribbon-lake",
+          "illustrationAlt": "A long, narrow lake stretching along the flat floor of a valley between mountains.",
+          "answer": "ribbon-lake",
+          "why": "This is a **ribbon lake** — the glacier dug a deeper section of rock, and a long, narrow lake was left when the ice melted."
+        }
+      ]
+    },
+    {
+      "id": "orographic-cause-effect",
+      "type": "cause-effect",
+      "title": "Why mountains are rainy",
+      "teaching": "Upland areas have harsher, wetter weather than nearby lowlands. When moist air is forced to rise over high ground, it cools, and drops its moisture as rain — a process called **orographic rainfall**.",
+      "prompt": "Read each situation and choose what happens.",
+      "hint": "Rising air cools down — and cool air can't hold on to its moisture.",
+      "illustration": "orographic-rain",
+      "illustrationAlt": "Clouds rising over a mountain and dropping rain on its slopes.",
+      "steps": [
+        {
+          "id": "rising-air",
+          "scenario": "Moist air blows in from the sea and meets the high ground of the Scottish Highlands.",
+          "question": "What happens to the air?",
+          "options": [
+            {
+              "id": "rises-cools-rains",
+              "label": "It is forced to rise, cools down, and drops its moisture as rain",
+              "correct": true,
+              "why": "Right — this is **orographic rainfall**. The high ground forces the air up, it cools as it rises, and the moisture falls as rain."
+            },
+            {
+              "id": "sinks-warms",
+              "label": "It sinks down and warms up",
+              "correct": false,
+              "why": "Not this one — high ground forces air to **rise**, not sink. As it rises it cools and drops its moisture as rain."
+            },
+            {
+              "id": "stops-still",
+              "label": "It stops moving completely",
+              "correct": false,
+              "why": "Not this one — the air keeps moving. It is forced to rise over the high ground, cools, and drops its moisture as rain."
+            }
+          ]
+        },
+        {
+          "id": "rainier-place",
+          "scenario": "Two places sit only a short distance apart: one high in the mountains, one on low-lying land.",
+          "question": "Which place is likely to be rainier?",
+          "options": [
+            {
+              "id": "mountains-rainier",
+              "label": "The place high in the mountains",
+              "correct": true,
+              "why": "Right — that is why the Scottish Highlands and the Lake District are noticeably rainier than low-lying areas nearby."
+            },
+            {
+              "id": "lowland-rainier",
+              "label": "The low-lying place",
+              "correct": false,
+              "why": "Not this one — rising air drops its rain over the high ground, so the mountains are rainier, even a short distance away."
+            },
+            {
+              "id": "same-rain",
+              "label": "Both get exactly the same rain",
+              "correct": false,
+              "why": "Not this one — high ground makes its own wetter weather, so the mountains are rainier than the lowlands nearby."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
