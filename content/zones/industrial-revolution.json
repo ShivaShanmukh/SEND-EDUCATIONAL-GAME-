@@ -1,0 +1,183 @@
+{
+  "id": "industrial-revolution",
+  "subject": "history",
+  "title": "The Industrial Revolution",
+  "shortTitle": "Industrial",
+  "tagline": "Factories, canals and railways change Britain forever.",
+  "reviewed": false,
+  "_sourceNotes": "Original writing from docs/expansion-subjects-expedition.md Section 2.3, grounded in standard KS3 Industrial Revolution history (factory system, Manchester cotton industry, canal and railway transport, urban public health). No textbook structure or wording copied.",
+  "interactions": [
+    {
+      "id": "industrial-timeline",
+      "type": "drag-order",
+      "title": "Britain becomes industrial",
+      "teaching": "From the mid-1700s, Britain changed from making things by hand at home to making them in big **factories**, powered first by water wheels and then by **steam engines**. **Manchester** became world-famous for its cotton mills — people nicknamed it **Cottonopolis**.",
+      "prompt": "Put these changes in the order they happened.",
+      "hint": "Canals came before railways. Cleaning up the crowded towns came last of all.",
+      "illustration": "mill-chimneys",
+      "illustrationAlt": "A row of tall factory chimneys and mill buildings against the sky.",
+      "items": [
+        {
+          "id": "canals-dug",
+          "label": "Canals are dug so barges can move heavy loads",
+          "why": "Canals came first — a horse pulling a barge could move far heavier loads than any cart on the rough roads."
+        },
+        {
+          "id": "factories-rise",
+          "label": "Big factories full of machines spring up in towns like Manchester",
+          "why": "Next came the factories — machines in one big building could spin more cotton in a day than a village could by hand."
+        },
+        {
+          "id": "railways-spread",
+          "label": "Railways spread across Britain from the early 1800s",
+          "why": "Railways came after canals, from the early 1800s — moving goods and people faster than ever before."
+        },
+        {
+          "id": "reforms",
+          "label": "Later in the 1800s, new laws start to clean up the crowded towns",
+          "why": "The clean-up came last — the crowded, unhealthy towns eventually forced public health reforms later in the 1800s."
+        }
+      ]
+    },
+    {
+      "id": "work-then-and-now",
+      "type": "sort",
+      "title": "Working life turns upside down",
+      "teaching": "Factory work was completely different from the farming and craft work that came before it — the kind of household work Tudor families did. Before, work followed **daylight and the seasons**. In a factory, the **machines set the pace** and the clock set the hours.",
+      "prompt": "Sort each description: is it life before factories, or factory life?",
+      "hint": "Ask who sets the pace — the sun and the seasons, or the machine and the clock?",
+      "illustration": "field-and-factory",
+      "illustrationAlt": "A split scene: a farm field with a cottage on one side, a factory with a chimney on the other.",
+      "buckets": [
+        { "id": "before-factories", "label": "Before factories — farm and craft work" },
+        { "id": "factory-life", "label": "Factory life" }
+      ],
+      "items": [
+        {
+          "id": "daylight-seasons",
+          "label": "Work follows daylight and the seasons",
+          "bucket": "before-factories",
+          "why": "This is life **before factories** — farmers and crafters worked while it was light and rested when it was not."
+        },
+        {
+          "id": "work-at-home",
+          "label": "Working at home or in your own village",
+          "bucket": "before-factories",
+          "why": "This is life **before factories** — spinning, weaving and farming happened in and around the home."
+        },
+        {
+          "id": "fixed-hours",
+          "label": "Long fixed hours set by the factory clock",
+          "bucket": "factory-life",
+          "why": "This is **factory life** — the clock ruled the day, whatever the season, and the hours were long."
+        },
+        {
+          "id": "machine-pace",
+          "label": "The same task repeated at the speed of the machine",
+          "bucket": "factory-life",
+          "why": "This is **factory life** — workers, including many children, had to keep up with the machine, not the other way round."
+        }
+      ]
+    },
+    {
+      "id": "industrial-spot",
+      "type": "image-match",
+      "title": "Spot the industrial scene",
+      "teaching": "Three things powered industrial Britain: **canals** carrying heavy loads by barge, **railways** moving goods and people fast, and **cotton mills** — the huge factories where the spinning machines ran.",
+      "prompt": "Look at each picture and choose what it shows.",
+      "hint": "Look for water (canal), tracks and steam (railway), or rows of windows and a tall chimney (mill).",
+      "illustration": "ind-mill",
+      "illustrationAlt": "A large brick mill building with rows of windows and a tall chimney.",
+      "options": [
+        { "id": "canal-option", "label": "Canal — heavy loads by barge" },
+        { "id": "railway-option", "label": "Railway — fast steam transport" },
+        { "id": "mill-option", "label": "Cotton mill — a factory full of machines" }
+      ],
+      "items": [
+        {
+          "id": "pic-canal",
+          "illustration": "ind-canal",
+          "illustrationAlt": "A long narrow boat on a still canal, with a towpath beside the water.",
+          "answer": "canal-option",
+          "why": "This is a **canal** — one horse on the towpath could pull a barge loaded with tonnes of coal."
+        },
+        {
+          "id": "pic-railway",
+          "illustration": "ind-railway",
+          "illustrationAlt": "A steam locomotive with a puff of steam, pulling wagons along a track.",
+          "answer": "railway-option",
+          "why": "This is a **railway** — from the early 1800s, steam trains moved goods and people faster than ever."
+        },
+        {
+          "id": "pic-mill",
+          "illustration": "ind-mill",
+          "illustrationAlt": "A large brick mill building with rows of windows and a tall chimney.",
+          "answer": "mill-option",
+          "why": "This is a **cotton mill** — hundreds of machines under one roof made Manchester 'Cottonopolis'."
+        }
+      ]
+    },
+    {
+      "id": "transport-growth",
+      "type": "cause-effect",
+      "title": "Transport makes towns grow",
+      "teaching": "Factories only worked if raw materials could get in and finished goods could get out. That is why transport mattered so much — a town that a **canal** or **railway** reached could grow fast, and a town they missed grew slowly.",
+      "prompt": "Read each situation and choose what happens next.",
+      "hint": "Cheaper, faster transport means more factories — and more factories mean more people.",
+      "illustration": "canal-barge",
+      "illustrationAlt": "A barge full of coal being pulled along a canal past a factory.",
+      "steps": [
+        {
+          "id": "canal-arrives",
+          "scenario": "A new canal reaches a small town. Suddenly coal and iron can arrive by barge instead of by cart on muddy roads.",
+          "question": "What is most likely to happen to the town?",
+          "options": [
+            {
+              "id": "town-grows",
+              "label": "Factories open and the town grows quickly",
+              "correct": true,
+              "why": "Right — cheap coal and iron made the town a good place to build factories, and workers followed the jobs."
+            },
+            {
+              "id": "town-empties",
+              "label": "Everyone leaves the town",
+              "correct": false,
+              "why": "Not this one — the canal brought materials and work, which pulled people in. Factories open and the town grows."
+            },
+            {
+              "id": "canal-ignored",
+              "label": "Nothing changes at all",
+              "correct": false,
+              "why": "Not this one — cheap transport changed everything for a town. Factories open and it grows quickly."
+            }
+          ]
+        },
+        {
+          "id": "growing-pains",
+          "scenario": "The town's factories keep hiring, and thousands of workers crowd in. Houses are thrown up quickly, with no clean water supply.",
+          "question": "What problem is most likely to follow?",
+          "options": [
+            {
+              "id": "disease-spreads",
+              "label": "Illness spreads in the cramped, dirty streets",
+              "correct": true,
+              "why": "Right — without clean water or sewers, disease spread fast. Problems like this eventually forced the public health reforms."
+            },
+            {
+              "id": "houses-empty",
+              "label": "The new houses all stay empty",
+              "correct": false,
+              "why": "Not this one — workers desperately needed homes near the factories, so the houses filled up fast. The real problem was illness spreading in the cramped streets."
+            },
+            {
+              "id": "no-problem",
+              "label": "There is no problem",
+              "correct": false,
+              "why": "Not this one — cramped houses with no clean water made illness spread. That is why the reforms later in the 1800s were needed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

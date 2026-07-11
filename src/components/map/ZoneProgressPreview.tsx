@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 import type { ReactElement } from "react";
+import { BlackoutStreetArt } from "./BlackoutStreetArt";
+import { CitySkylineArt } from "./CitySkylineArt";
+import { HeadlandStackArt } from "./HeadlandStackArt";
 import { HighlandRiseArt } from "./HighlandRiseArt";
+import { IndustryArt } from "./IndustryArt";
 import { RiverDrawPath } from "./RiverDrawPath";
 import { RomanWallArt } from "./RomanWallArt";
 import { TudorVillageArt } from "./TudorVillageArt";
@@ -60,6 +64,34 @@ export function ZoneProgressPreview({
       art = (
         <g transform="translate(20 66)">
           <RomanWallArt length={160} progress={shown} total={total} height={16} />
+        </g>
+      );
+      break;
+    case "coasts":
+      art = (
+        <g transform="translate(100 70) scale(2)">
+          <HeadlandStackArt progress={shown} />
+        </g>
+      );
+      break;
+    case "towns-and-cities":
+      art = (
+        <g transform="translate(100 74) scale(2)">
+          <CitySkylineArt progress={shown} />
+        </g>
+      );
+      break;
+    case "industrial-revolution":
+      art = (
+        <g transform="translate(100 58) scale(1.9)">
+          <IndustryArt progress={shown} />
+        </g>
+      );
+      break;
+    case "wwii-home-front":
+      art = (
+        <g transform="translate(100 74) scale(2.2)">
+          <BlackoutStreetArt progress={shown} />
         </g>
       );
       break;

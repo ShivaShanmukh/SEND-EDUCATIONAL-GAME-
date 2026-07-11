@@ -6,6 +6,8 @@ interface Props {
   progress: number;
   total: number;
   strokeWidth?: number;
+  /** Extra class to restyle the stroke (e.g. rail-draw, trail-draw). */
+  variant?: string;
 }
 
 /**
@@ -18,6 +20,7 @@ export function RiverDrawPath({
   progress,
   total,
   strokeWidth = 3,
+  variant,
 }: Props): ReactElement {
   const d = points
     .map((p, i) => `${i === 0 ? "M" : "L"}${p.x.toFixed(1)} ${p.y.toFixed(1)}`)
@@ -25,14 +28,16 @@ export function RiverDrawPath({
   const fraction = total === 0 ? 0 : Math.min(progress / total, 1);
   return (
     <path
-      className="river-draw"
+      className={variant === undefined ? "river-draw" : `river-draw ${variant}`}
       d={d}
       pathLength={100}
       strokeDasharray={100}
       strokeDashoffset={100 - fraction * 100}
       strokeWidth={strokeWidth}
       fill="none"
-      strokeLinecap="round"
+      // At zero progress a round cap still paints a dot at the source after
+      // the dashoffset transition lands on 100 — use a butt cap until drawn.
+      strokeLinecap={fraction === 0 ? "butt" : "round"}
       strokeLinejoin="round"
     />
   );

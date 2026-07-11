@@ -2,7 +2,11 @@ import type { ReactElement } from "react";
 import type { ZoneContent } from "../../content/types";
 import { UK_PATHS, UK_VIEWBOX } from "../../map/ukOutline.generated";
 import {
+  BLACKOUT_ANCHOR,
+  CITY_ANCHOR,
+  COAST_ANCHOR,
   HIGHLANDS_ANCHOR,
+  INDUSTRY_ANCHOR,
   LABELS,
   MARKERS,
   THAMES_POINTS,
@@ -10,7 +14,11 @@ import {
   WALL_END,
   WALL_START,
 } from "../../map/zoneGeography";
+import { BlackoutStreetArt } from "./BlackoutStreetArt";
+import { CitySkylineArt } from "./CitySkylineArt";
+import { HeadlandStackArt } from "./HeadlandStackArt";
 import { HighlandRiseArt } from "./HighlandRiseArt";
+import { IndustryArt } from "./IndustryArt";
 import { RiverDrawPath } from "./RiverDrawPath";
 import { RomanWallArt } from "./RomanWallArt";
 import { TudorVillageArt } from "./TudorVillageArt";
@@ -18,6 +26,8 @@ import { TudorVillageArt } from "./TudorVillageArt";
 interface Props {
   zones: readonly ZoneContent[];
   progress: Readonly<Record<string, readonly string[]>>;
+  /** The expedition's golden route: stop zone ids in journey order. */
+  trail?: { zoneIds: readonly string[]; legsDone: number };
 }
 
 /**
@@ -25,10 +35,16 @@ interface Props {
  * Geography data, OGL v3.0); each zone's progress redraws the map at that
  * zone's real location — the reward looks like the content itself.
  */
-export function UKMap({ zones, progress }: Props): ReactElement {
+export function UKMap({ zones, progress, trail }: Props): ReactElement {
   const done = (zoneId: string): number => (progress[zoneId] ?? []).length;
   const total = (zoneId: string): number =>
     zones.find((z) => z.id === zoneId)?.interactions.length ?? 4;
+  const trailPoints =
+    trail === undefined
+      ? []
+      : trail.zoneIds
+          .map((id) => MARKERS[id])
+          .filter((p): p is { x: number; y: number } => p !== undefined);
 
   return (
     <svg
@@ -60,6 +76,27 @@ export function UKMap({ zones, progress }: Props): ReactElement {
           total={total("roman-britain")}
         />
       </g>
+      <g transform={`translate(${COAST_ANCHOR.x} ${COAST_ANCHOR.y}) scale(0.55)`}>
+        <HeadlandStackArt progress={done("coasts")} />
+      </g>
+      <g transform={`translate(${CITY_ANCHOR.x} ${CITY_ANCHOR.y}) scale(0.6)`}>
+        <CitySkylineArt progress={done("towns-and-cities")} />
+      </g>
+      <g transform={`translate(${INDUSTRY_ANCHOR.x} ${INDUSTRY_ANCHOR.y}) scale(0.6)`}>
+        <IndustryArt progress={done("industrial-revolution")} />
+      </g>
+      <g transform={`translate(${BLACKOUT_ANCHOR.x} ${BLACKOUT_ANCHOR.y}) scale(0.6)`}>
+        <BlackoutStreetArt progress={done("wwii-home-front")} />
+      </g>
+      {trail !== undefined && trailPoints.length >= 2 && (
+        <RiverDrawPath
+          points={trailPoints}
+          progress={trail.legsDone}
+          total={trailPoints.length - 1}
+          strokeWidth={2.5}
+          variant="trail-draw"
+        />
+      )}
 
       {zones.map((zone) => {
         const marker = MARKERS[zone.id];

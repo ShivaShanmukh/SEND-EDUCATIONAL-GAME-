@@ -1,0 +1,191 @@
+{
+  "id": "coasts",
+  "subject": "geography",
+  "title": "Coasts",
+  "shortTitle": "Coasts",
+  "tagline": "How the sea carves cliffs, caves and stacks.",
+  "reviewed": false,
+  "_sourceNotes": "Original writing from docs/expansion-subjects-expedition.md Section 2.1, grounded in standard KS3 coastal geography (erosion processes, headland-to-stack sequence, longshore drift, coastal management). No textbook structure or wording copied.",
+  "interactions": [
+    {
+      "id": "stack-formation-order",
+      "type": "drag-order",
+      "title": "From headland to stack",
+      "teaching": "A **headland** is hard rock that juts out into the sea after the softer rock around it has worn away. Waves keep attacking it. A crack grows into a **cave**, the cave breaks through into an **arch**, and when the arch's roof falls in, a lone pillar called a **stack** is left standing in the sea.",
+      "prompt": "Put the stages in order, from the first attack on the rock to the finished stack.",
+      "hint": "It starts with a small crack and ends with a pillar standing alone in the water.",
+      "illustration": "headland-sequence",
+      "illustrationAlt": "A rocky headland in the sea showing a cave, an arch, and a lone stack in a row.",
+      "items": [
+        {
+          "id": "crack",
+          "label": "Waves attack a crack in the headland",
+          "why": "It starts small — waves find a weak crack in the rock and hammer at it, over and over."
+        },
+        {
+          "id": "cave",
+          "label": "The crack is worn into a cave",
+          "why": "Next the crack grows into a cave, as the waves scoop out more and more rock."
+        },
+        {
+          "id": "arch",
+          "label": "The cave breaks right through — an arch",
+          "why": "Then the cave wears all the way through the headland, leaving a bridge of rock called an arch."
+        },
+        {
+          "id": "stack",
+          "label": "The arch's roof collapses, leaving a stack",
+          "why": "Last of all the roof falls in under its own weight. The pillar left standing alone is the stack."
+        }
+      ]
+    },
+    {
+      "id": "defence-sort",
+      "type": "sort",
+      "title": "Protecting the coast",
+      "teaching": "Coastal towns have to choose how to fight erosion. **Hard defences** are strong structures built to block the sea, like sea walls. **Soft approaches** work with nature instead, like adding fresh sand to a beach — gentler, but they need doing again and again.",
+      "prompt": "Sort each way of protecting the coast into the right group.",
+      "hint": "If it is something solid built to block or trap the sea, it is a hard defence.",
+      "illustration": "sea-wall",
+      "illustrationAlt": "A curved concrete sea wall holding back waves, with houses safe behind it.",
+      "buckets": [
+        { "id": "hard-defence", "label": "Hard defence — built to block the sea" },
+        { "id": "soft-approach", "label": "Soft approach — works with nature" }
+      ],
+      "items": [
+        {
+          "id": "sea-wall-item",
+          "label": "A concrete sea wall along the front of a town",
+          "bucket": "hard-defence",
+          "why": "A sea wall is a **hard defence** — a solid barrier built to block the waves. Strong, but expensive."
+        },
+        {
+          "id": "groynes-item",
+          "label": "Groynes — wooden barriers running out into the sea to trap sand",
+          "bucket": "hard-defence",
+          "why": "Groynes are a **hard defence** — built structures that trap sand the sea is moving along the beach."
+        },
+        {
+          "id": "nourishment-item",
+          "label": "Beach nourishment — adding fresh sand to build the beach up",
+          "bucket": "soft-approach",
+          "why": "Beach nourishment is a **soft approach** — it works with natural processes, but the sand needs topping up over time."
+        },
+        {
+          "id": "retreat-item",
+          "label": "Managed retreat — letting a low-value stretch of coast erode naturally",
+          "bucket": "soft-approach",
+          "why": "Managed retreat is a **soft approach** — instead of fighting the sea, people step back and let nature take its course."
+        }
+      ]
+    },
+    {
+      "id": "landform-spot",
+      "type": "image-match",
+      "title": "Spot the coastal landform",
+      "teaching": "The sea carves the coast into shapes you can learn to recognise: a **headland** jutting out, a **cave** worn into it, an **arch** right through it, and a **stack** standing alone.",
+      "prompt": "Look at each picture and choose what it shows.",
+      "hint": "Ask yourself: does the rock jut out, have a hole part-way, have a hole right through, or stand alone?",
+      "illustration": "coast-stack",
+      "illustrationAlt": "A tall pillar of rock standing alone in the sea near a cliff.",
+      "options": [
+        { "id": "headland", "label": "Headland — hard rock jutting out into the sea" },
+        { "id": "cave", "label": "Cave — a hollow worn into the rock" },
+        { "id": "arch", "label": "Arch — a hole worn right through" },
+        { "id": "stack", "label": "Stack — a pillar standing alone" }
+      ],
+      "items": [
+        {
+          "id": "pic-headland",
+          "illustration": "coast-headland",
+          "illustrationAlt": "A ridge of rock sticking out into the sea, with waves either side.",
+          "answer": "headland",
+          "why": "This is a **headland** — harder rock left jutting out after the softer rock around it eroded away."
+        },
+        {
+          "id": "pic-cave",
+          "illustration": "coast-cave",
+          "illustrationAlt": "A dark hollow worn into the base of a sea cliff.",
+          "answer": "cave",
+          "why": "This is a **cave** — waves have hammered a weak crack until it opened into a hollow."
+        },
+        {
+          "id": "pic-arch",
+          "illustration": "coast-arch",
+          "illustrationAlt": "A natural rock bridge over the sea, with water flowing right through the gap.",
+          "answer": "arch",
+          "why": "This is an **arch** — the cave has broken all the way through the headland."
+        },
+        {
+          "id": "pic-stack",
+          "illustration": "coast-stack",
+          "illustrationAlt": "A tall pillar of rock standing alone in the sea near a cliff.",
+          "answer": "stack",
+          "why": "This is a **stack** — the arch's roof has collapsed, leaving this pillar on its own."
+        }
+      ]
+    },
+    {
+      "id": "coast-management",
+      "type": "cause-effect",
+      "title": "Choices on the coast",
+      "teaching": "The sea moves sand sideways along some coasts — this is called **longshore drift**. Anything that blocks or changes it in one place changes the beaches further along too. On England's south coast, the **Jurassic Coast** shows nearly every coastal landform in one stretch.",
+      "prompt": "Read each situation and choose what happens next.",
+      "hint": "Sand trapped in one place cannot travel on to the next beach.",
+      "illustration": "groynes-beach",
+      "illustrationAlt": "A sandy beach divided by wooden groynes, with sand piled up against one side of each barrier.",
+      "steps": [
+        {
+          "id": "groynes-downdrift",
+          "scenario": "A seaside town builds groynes to trap sand and keep its beach. The sea usually carries sand along the coast to the next village.",
+          "question": "What is most likely to happen to the next village's beach?",
+          "options": [
+            {
+              "id": "starved-beach",
+              "label": "It slowly shrinks, because less sand arrives",
+              "correct": true,
+              "why": "Right — the groynes trap the sand before it can travel on, so the next beach along is starved of new sand."
+            },
+            {
+              "id": "bigger-beach",
+              "label": "It gets much bigger",
+              "correct": false,
+              "why": "Not this one — the groynes hold the sand back, so less sand reaches the village, not more. Its beach slowly shrinks."
+            },
+            {
+              "id": "no-effect",
+              "label": "Nothing changes",
+              "correct": false,
+              "why": "Not this one — beaches along a coast are connected by the moving sand. Trap it in one place and the next beach slowly shrinks."
+            }
+          ]
+        },
+        {
+          "id": "nourishment-choice",
+          "scenario": "Another town's beach has washed away. The town adds thousands of tonnes of fresh sand — beach nourishment.",
+          "question": "What should the town expect?",
+          "options": [
+            {
+              "id": "repeat-needed",
+              "label": "A good beach again — but the sand will need topping up in future",
+              "correct": true,
+              "why": "Right — nourishment works with nature, so the sea keeps moving the new sand too. It has to be repeated over time."
+            },
+            {
+              "id": "fixed-forever",
+              "label": "The beach is fixed forever",
+              "correct": false,
+              "why": "Not this one — the sea never stops moving sand. The beach will be good for a while, but the sand needs topping up again in future."
+            },
+            {
+              "id": "sea-stops",
+              "label": "The sea stops eroding the coast",
+              "correct": false,
+              "why": "Not this one — new sand does not stop the waves. It gives them something to wear away first, and it needs topping up in future."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

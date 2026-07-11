@@ -1,14 +1,22 @@
 import type { ReactElement } from "react";
+import { CITY_ART } from "./cities";
+import { COAST_ART } from "./coasts";
 import { HIGHLAND_ART } from "./highlands";
+import { INDUSTRIAL_ART } from "./industrial";
 import { RIVER_ART } from "./rivers";
 import { ROMAN_ART } from "./romans";
 import { TUDOR_ART } from "./tudor";
+import { WWII_ART } from "./wwii";
 
 const ART: Record<string, ReactElement> = {
   ...RIVER_ART,
   ...TUDOR_ART,
   ...HIGHLAND_ART,
   ...ROMAN_ART,
+  ...COAST_ART,
+  ...CITY_ART,
+  ...INDUSTRIAL_ART,
+  ...WWII_ART,
 };
 
 interface IllustrationProps {

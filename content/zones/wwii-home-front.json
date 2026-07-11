@@ -1,0 +1,197 @@
+{
+  "id": "wwii-home-front",
+  "subject": "history",
+  "title": "Britain in World War II",
+  "shortTitle": "Home Front",
+  "tagline": "How everyday life changed on the home front.",
+  "reviewed": false,
+  "_sourceNotes": "Original writing from docs/expansion-subjects-expedition.md Section 2.4, grounded in standard KS3 home-front history (evacuation, rationing, the blackout, Anderson shelters). Deliberately covers home-front daily life only — no combat, casualties, or distressing imagery, by design. Flag for teacher review with particular care (tone).",
+  "interactions": [
+    {
+      "id": "ration-sort",
+      "type": "sort",
+      "title": "What was rationed?",
+      "teaching": "During the war, Britain had to make food supplies last and share them fairly. **Rationing** limited how much of certain foods each person could buy, using a **ration book**. Families got creative — and grew their own vegetables wherever they could, in the **Dig for Victory** campaign.",
+      "prompt": "Sort each food: was it rationed, or not?",
+      "hint": "Foods that came from far away or were scarce were rationed. Food you could grow yourself was not.",
+      "illustration": "ration-book",
+      "illustrationAlt": "A small buff-coloured ration book with stamps, next to weekly portions of butter and sugar.",
+      "buckets": [
+        { "id": "rationed", "label": "Rationed — limited by the ration book" },
+        { "id": "not-rationed", "label": "Not rationed" }
+      ],
+      "items": [
+        {
+          "id": "sugar",
+          "label": "Sugar",
+          "bucket": "rationed",
+          "why": "Sugar was **rationed** — most of it came by ship from overseas, so every spoonful had to be counted."
+        },
+        {
+          "id": "butter",
+          "label": "Butter",
+          "bucket": "rationed",
+          "why": "Butter was **rationed** — each person's weekly portion was small enough to fit in your hand."
+        },
+        {
+          "id": "meat",
+          "label": "Meat",
+          "bucket": "rationed",
+          "why": "Meat was **rationed** — families planned the whole week's meals around their small meat allowance."
+        },
+        {
+          "id": "garden-veg",
+          "label": "Vegetables from your own garden",
+          "bucket": "not-rationed",
+          "why": "Home-grown vegetables were **not rationed** — that is exactly why the Dig for Victory campaign asked everyone to grow them."
+        },
+        {
+          "id": "fish-chips",
+          "label": "Fish and chips",
+          "bucket": "not-rationed",
+          "why": "Fish and chips were famously **not rationed** — a rare treat that helped keep spirits up."
+        }
+      ]
+    },
+    {
+      "id": "homefront-day-order",
+      "type": "drag-order",
+      "title": "A day on the home front",
+      "teaching": "Ordinary days changed shape during the war. Shopping needed the **ration book**. Gardens became vegetable plots. Before dark, every window had to be covered for the **blackout**, and if the air raid siren sounded, families went to their **shelter** until the all-clear.",
+      "prompt": "Put this family's wartime day in order, from morning to night.",
+      "hint": "Shopping happens in the morning, the blackout starts before dark, and the shelter comes last, at night.",
+      "illustration": "homefront-day",
+      "illustrationAlt": "A house with a vegetable garden, washing on the line, and blackout curtains ready at the windows.",
+      "items": [
+        {
+          "id": "morning-shopping",
+          "label": "Morning — queue at the shops with the ration book",
+          "why": "The day started with the shopping queue — the ration book decided exactly how much butter and sugar you could take home."
+        },
+        {
+          "id": "afternoon-garden",
+          "label": "Afternoon — dig and water the vegetable patch",
+          "why": "Afternoons were for the garden — Dig for Victory turned flower beds and parks into vegetable plots."
+        },
+        {
+          "id": "evening-blackout",
+          "label": "Evening — put up the blackout curtains before dark",
+          "why": "Before dark, every window had to be covered — even a small chink of light could bring the warden to your door."
+        },
+        {
+          "id": "night-shelter",
+          "label": "Night — head to the Anderson shelter when the siren sounds",
+          "why": "Night came last — if the siren sounded, the family took blankets to the shelter and waited for the all-clear."
+        }
+      ]
+    },
+    {
+      "id": "homefront-objects",
+      "type": "image-match",
+      "title": "Spot the home-front object",
+      "teaching": "At the start of the war, many city children were **evacuated** — sent to stay with host families in the countryside, each with a small suitcase and a name label. Other everyday objects tell the same story of a changed daily life: the ration book, the Anderson shelter, the blackout curtain.",
+      "prompt": "Look at each picture and choose what it shows.",
+      "hint": "The shelter is curved metal in a garden. The suitcase has a name label tied to it.",
+      "illustration": "ww2-ration-book",
+      "illustrationAlt": "A small buff-coloured ration book with rows of stamps inside.",
+      "options": [
+        { "id": "ration-option", "label": "Ration book — for the weekly food allowance" },
+        { "id": "shelter-option", "label": "Anderson shelter — safety in the garden" },
+        { "id": "blackout-option", "label": "Blackout curtain — no light after dark" },
+        { "id": "suitcase-option", "label": "Evacuee's suitcase — off to the countryside" }
+      ],
+      "items": [
+        {
+          "id": "pic-ration",
+          "illustration": "ww2-ration-book",
+          "illustrationAlt": "A small buff-coloured ration book with rows of stamps inside.",
+          "answer": "ration-option",
+          "why": "This is a **ration book** — the shopkeeper crossed off or cut out a coupon each time you bought rationed food."
+        },
+        {
+          "id": "pic-shelter",
+          "illustration": "ww2-anderson",
+          "illustrationAlt": "A curved corrugated-metal shelter half-buried in a garden, with soil and plants on top.",
+          "answer": "shelter-option",
+          "why": "This is an **Anderson shelter** — curved metal sheets, half-buried in the garden, often with vegetables growing on top."
+        },
+        {
+          "id": "pic-blackout",
+          "illustration": "ww2-blackout-window",
+          "illustrationAlt": "A window at night completely covered by a thick dark curtain, with no light showing.",
+          "answer": "blackout-option",
+          "why": "This is a **blackout curtain** — thick, dark material that let no light escape after dark."
+        },
+        {
+          "id": "pic-suitcase",
+          "illustration": "ww2-suitcase",
+          "illustrationAlt": "A small brown suitcase with a name label tied to the handle.",
+          "answer": "suitcase-option",
+          "why": "This is an **evacuee's suitcase** — packed for a child leaving the city to stay with a host family in the countryside."
+        }
+      ]
+    },
+    {
+      "id": "blackout-choices",
+      "type": "cause-effect",
+      "title": "Living with the blackout",
+      "teaching": "The **blackout** meant no light could show after dark — thick curtains, painted-over windows, no streetlights. **Wardens** patrolled the streets to check. It changed every evening at home, but people found ways to carry on, and communities pulled together.",
+      "prompt": "Read each situation and choose what happens next.",
+      "hint": "The wardens' job was to make sure no light showed — and the siren always meant the same thing.",
+      "illustration": "blackout-street",
+      "illustrationAlt": "A street of houses at night with every window dark and no streetlights lit.",
+      "steps": [
+        {
+          "id": "light-showing",
+          "scenario": "It is a dark evening. One family's curtain has slipped, and a strip of bright light shines out into the street.",
+          "question": "What is most likely to happen next?",
+          "options": [
+            {
+              "id": "warden-knocks",
+              "label": "A warden knocks and asks them to cover the light",
+              "correct": true,
+              "why": "Right — wardens patrolled every street, and even a small strip of light meant a knock at the door: 'Put that light out!'"
+            },
+            {
+              "id": "nobody-notices",
+              "label": "Nobody notices",
+              "correct": false,
+              "why": "Not this one — with every other window dark, one lit strip stood out for miles. A warden would knock and ask them to cover it."
+            },
+            {
+              "id": "lights-on",
+              "label": "The streetlights get switched on to match",
+              "correct": false,
+              "why": "Not this one — streetlights stayed off all through the blackout. Instead, a warden would knock and ask them to cover the light."
+            }
+          ]
+        },
+        {
+          "id": "siren-sounds",
+          "scenario": "Later that night, the air raid siren begins to wail across the neighbourhood.",
+          "question": "What does the family do?",
+          "options": [
+            {
+              "id": "go-to-shelter",
+              "label": "Take blankets to the shelter and wait for the all-clear",
+              "correct": true,
+              "why": "Right — the siren meant one thing: head to the Anderson shelter or the public shelter, and wait together for the all-clear signal."
+            },
+            {
+              "id": "turn-on-lights",
+              "label": "Turn all the lights on",
+              "correct": false,
+              "why": "Not this one — lights had to stay hidden, siren or not. The family would take blankets to the shelter and wait for the all-clear."
+            },
+            {
+              "id": "ignore-it",
+              "label": "Ignore it and go to sleep",
+              "correct": false,
+              "why": "Not this one — everyone knew the siren was the signal to move. The family would head to the shelter and wait for the all-clear."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -22,7 +22,7 @@ interface Props {
 
 type Phase = "teach" | "task" | "restored";
 
-function TaskBody(props: {
+export function TaskBody(props: {
   interaction: Interaction;
   session: SessionState;
   onWrong: () => void;

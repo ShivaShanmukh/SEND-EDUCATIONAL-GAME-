@@ -1,0 +1,196 @@
+{
+  "id": "towns-and-cities",
+  "subject": "geography",
+  "title": "Towns & Cities",
+  "shortTitle": "Cities",
+  "tagline": "Why cities grow where they do, and how they fit together.",
+  "reviewed": false,
+  "_sourceNotes": "Original writing from docs/expansion-subjects-expedition.md Section 2.2, grounded in standard KS3 settlement geography (site advantages, land use zones, urbanisation and its challenges; Birmingham as the anchor example). No textbook structure or wording copied.",
+  "interactions": [
+    {
+      "id": "settlement-growth-order",
+      "type": "drag-order",
+      "title": "How a settlement grows",
+      "teaching": "Towns and cities did not appear by accident. Most grew from one original advantage — a **river crossing**, good farmland, a harbour, or a trade route. **Birmingham** grew fast partly because of its central position and the coal and iron nearby.",
+      "prompt": "Put the stages of a city's growth in order, from first settlement to today.",
+      "hint": "It starts with a handful of homes at a river crossing, and ends with a modern city.",
+      "illustration": "settlement-river",
+      "illustrationAlt": "A few small houses beside a bridge over a river, with fields around them.",
+      "items": [
+        {
+          "id": "first-settlement",
+          "label": "A few families settle at an easy river crossing",
+          "why": "It starts with the advantage — a safe place to cross the river drew the first settlers."
+        },
+        {
+          "id": "market-town",
+          "label": "Traders arrive and it grows into a market town",
+          "why": "Next comes trade — travellers had to pass the crossing, so a market grew where the routes met."
+        },
+        {
+          "id": "industry-arrives",
+          "label": "Factories, canals and railways bring rapid growth",
+          "why": "Then industry arrives — factories and new transport links pulled in thousands of workers."
+        },
+        {
+          "id": "modern-city",
+          "label": "A modern city, with suburbs spreading out from the centre",
+          "why": "Last of all comes today's city — still centred on the old crossing point, with suburbs spreading outwards."
+        }
+      ]
+    },
+    {
+      "id": "land-use-sort",
+      "type": "sort",
+      "title": "Zones of a city",
+      "teaching": "Cities are organised into zones. The **city centre** holds shops, offices and the oldest buildings. The **suburbs** further out have newer houses and more green space. **Industrial areas** sit near transport links — canals and railways once, motorways today — because factories need to move goods.",
+      "prompt": "Sort each description into the zone where you would expect to find it.",
+      "hint": "Think about distance from the middle: oldest and busiest in the centre, newer and greener further out.",
+      "illustration": "city-zones",
+      "illustrationAlt": "A simple diagram of a city: tall buildings in the middle, houses around them, and factories near a road at the edge.",
+      "buckets": [
+        { "id": "city-centre", "label": "City centre" },
+        { "id": "suburbs", "label": "Suburbs" },
+        { "id": "industrial-area", "label": "Industrial area" }
+      ],
+      "items": [
+        {
+          "id": "shops-offices",
+          "label": "Shops, offices and the city's oldest buildings",
+          "bucket": "city-centre",
+          "why": "These belong in the **city centre** — the oldest part, where the settlement first grew."
+        },
+        {
+          "id": "bus-routes",
+          "label": "The place where most bus and train routes meet",
+          "bucket": "city-centre",
+          "why": "Transport routes meet in the **city centre** — everyone needs to reach the middle."
+        },
+        {
+          "id": "newer-houses",
+          "label": "Newer houses with gardens and green space",
+          "bucket": "suburbs",
+          "why": "These are the **suburbs** — built later, further out, with more room for gardens."
+        },
+        {
+          "id": "quiet-streets",
+          "label": "Quieter streets a bus ride from the centre",
+          "bucket": "suburbs",
+          "why": "Quieter streets away from the middle are the **suburbs** — homes first, workplaces second."
+        },
+        {
+          "id": "warehouses",
+          "label": "Factories and warehouses beside a motorway",
+          "bucket": "industrial-area",
+          "why": "This is an **industrial area** — factories sit near big transport links so goods can move easily."
+        },
+        {
+          "id": "goods-yard",
+          "label": "Big sheds where lorries load and unload goods",
+          "bucket": "industrial-area",
+          "why": "Moving goods is what an **industrial area** is for — that is why it hugs the main roads and railways."
+        }
+      ]
+    },
+    {
+      "id": "city-scene-spot",
+      "type": "image-match",
+      "title": "Spot the city zone",
+      "teaching": "You can often tell which zone of a city you are in just by looking: tall, tightly packed buildings in the **centre**; rows of houses with gardens in the **suburbs**; big flat sheds and chimneys in an **industrial area**.",
+      "prompt": "Look at each picture and choose which zone it shows.",
+      "hint": "Count the height: tallest in the centre, lowest and greenest in the suburbs.",
+      "illustration": "city-centre",
+      "illustrationAlt": "Tall office buildings packed closely together against the sky.",
+      "options": [
+        { "id": "centre-option", "label": "City centre — tall and tightly packed" },
+        { "id": "suburb-option", "label": "Suburb — houses with gardens" },
+        { "id": "industrial-option", "label": "Industrial area — big sheds near transport" }
+      ],
+      "items": [
+        {
+          "id": "pic-centre",
+          "illustration": "city-centre",
+          "illustrationAlt": "Tall office buildings packed closely together against the sky.",
+          "answer": "centre-option",
+          "why": "This is the **city centre** — land here is expensive, so buildings grow tall and stand close together."
+        },
+        {
+          "id": "pic-suburb",
+          "illustration": "city-suburb",
+          "illustrationAlt": "A quiet street of similar houses, each with a small garden and a tree.",
+          "answer": "suburb-option",
+          "why": "This is a **suburb** — newer houses with gardens, built as the city spread outwards."
+        },
+        {
+          "id": "pic-industrial",
+          "illustration": "city-industrial",
+          "illustrationAlt": "Long low warehouses with lorries parked outside, beside a wide road.",
+          "answer": "industrial-option",
+          "why": "This is an **industrial area** — long, low buildings beside a big road, built for moving goods."
+        }
+      ]
+    },
+    {
+      "id": "urbanisation-effects",
+      "type": "cause-effect",
+      "title": "When a city grows",
+      "teaching": "People moving into cities is called **urbanisation**. It happens for good reasons — jobs, schools, hospitals, family — and it is still happening today. But a growing city has to keep up: every new family needs a home, a school place, and a way to get around.",
+      "prompt": "Read each situation and choose what happens next.",
+      "hint": "More people arriving means more demand for the things a city provides.",
+      "illustration": "busy-street",
+      "illustrationAlt": "A busy city street full of people, buses and shops.",
+      "steps": [
+        {
+          "id": "jobs-pull",
+          "scenario": "A city's factories and offices are hiring. Thousands of people move in from smaller towns to take the new jobs.",
+          "question": "What is most likely to happen to housing in the city?",
+          "options": [
+            {
+              "id": "housing-pressure",
+              "label": "Homes get harder to find and more expensive",
+              "correct": true,
+              "why": "Right — every new worker needs somewhere to live, so homes are snapped up faster than they can be built."
+            },
+            {
+              "id": "houses-cheaper",
+              "label": "Houses get cheaper",
+              "correct": false,
+              "why": "Not this one — more people wanting homes pushes prices up, not down. Homes get harder to find and more expensive."
+            },
+            {
+              "id": "city-shrinks",
+              "label": "The city gets smaller",
+              "correct": false,
+              "why": "Not this one — people are moving in, not out. The city grows, and homes get harder to find."
+            }
+          ]
+        },
+        {
+          "id": "growth-planning",
+          "scenario": "The city keeps growing. Planners must decide what the new neighbourhoods will need.",
+          "question": "Which of these should the planners make sure of?",
+          "options": [
+            {
+              "id": "services-keep-up",
+              "label": "Enough schools, hospitals and green space for everyone",
+              "correct": true,
+              "why": "Right — a city is more than houses. Growing neighbourhoods need schools, healthcare and parks to keep up."
+            },
+            {
+              "id": "only-houses",
+              "label": "Only houses — nothing else is needed",
+              "correct": false,
+              "why": "Not this one — families also need school places, doctors and parks. Planners have to provide those too."
+            },
+            {
+              "id": "stop-people",
+              "label": "That nobody new is allowed to move in",
+              "correct": false,
+              "why": "Not this one — people have always moved to cities for work and family. Planning for growth works better than trying to stop it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

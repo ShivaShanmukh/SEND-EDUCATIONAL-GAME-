@@ -108,7 +108,86 @@ h2 {
   margin-top: 0.75rem;
 }
 
-/* --- Map view --- */
+/* --- Map view: subject panel on the left, living map + zone cards beside --- */
+.app-map {
+  max-width: 1020px;
+}
+
+.map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Quiet utility, not a second main menu: aged paper, ink, no accent. */
+.subject-panel {
+  background: var(--paper);
+  border: 2px solid rgba(58, 49, 40, 0.15);
+  border-radius: var(--radius);
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.subject-panel-title {
+  font-size: 1.05rem;
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.panel-field {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.panel-field-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.panel-select {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--paper-bright);
+  border: 2px solid rgba(58, 49, 40, 0.25);
+  border-radius: 10px;
+  min-height: 48px;
+  padding: 0.35rem 0.5rem;
+  width: 100%;
+}
+
+.panel-select:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+}
+
+.reset-area {
+  border-top: 2px solid rgba(58, 49, 40, 0.12);
+  padding-top: 0.5rem;
+}
+
+.reset-confirm {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.reset-question {
+  margin: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 720px) {
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .subject-panel {
+    order: 2;
+  }
+}
+
 .map-header {
   text-align: center;
   margin-bottom: 1.5rem;
@@ -212,6 +291,32 @@ h2 {
 .river-draw {
   stroke: var(--teal);
   transition: stroke-dashoffset 700ms ease;
+}
+
+/* Restyled path-draws: railway on the living map, the expedition trail. */
+.rail-draw {
+  stroke: var(--ink-soft);
+}
+
+.trail-draw {
+  stroke: var(--amber);
+}
+
+/* --- Expedition: the capstone journey card below the zones --- */
+.expedition-area {
+  margin-top: 1.25rem;
+}
+
+.expedition-card {
+  width: 100%;
+  border-color: var(--amber);
+  background: var(--amber-soft);
+}
+
+.expedition-locked {
+  color: var(--ink-soft);
+  text-align: center;
+  margin: 0;
 }
 
 .zone-preview {
